@@ -38,6 +38,8 @@ Discover what makes your AI assistant powerful
 - [Drag & Drop](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/drag-and-drop.mdx)
 - [Plan & Act](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/plan-and-act.mdx)
 - [Workflows](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/slash-commands/workflows.mdx)
+- [Focus Chain](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/focus-chain.mdx)
+- [Auto Compact](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/auto-compact.mdx)
 - [Editing Messages](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/editing-messages.mdx)
 - @Mentions
   - [Overview](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/at-mentions/overview.mdx)
@@ -51,6 +53,7 @@ Discover what makes your AI assistant powerful
   - [/newrule](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/slash-commands/new-rule.mdx)
   - [/smol](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/slash-commands/smol.mdx)
   - [/reportbug](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/slash-commands/report-bug.mdx)
+  - [/deep-planning](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/slash-commands/deep-planning.mdx)
 - Commands & Shortcuts
   - [Overview](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/commands-and-shortcuts/overview.mdx)
   - [Code Commands](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/commands-and-shortcuts/code-commands.mdx)
@@ -113,9 +116,9 @@ Integrate with major providers and frameworks
 
 - [Anthropic](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/anthropic.mdx)
 - AWS Bedrock
-    - [API Key Authentication](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/aws-bedrock-with-apikey-authentication.mdx)
-    - [IAM Credentials Authentication](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/aws-bedrock-with-credentials-authentication.mdx)
-    - [CLI Profile (SSO) Authentication](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/aws-bedrock-with-profile-authentication.mdx)
+    - [API Key Authentication](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/aws-bedrock/api-key.mdx)
+    - [IAM Credentials Authentication](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/aws-bedrock/iam-credentials.mdx)
+    - [CLI Profile (SSO) Authentication](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/aws-bedrock/cli-profile.mdx)
 - [Claude Code](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/claude-code.mdx)
 - [GCP Vertex AI](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/gcp-vertex-ai.mdx)
 - [LiteLLM & HAI (using Codestral)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/litellm-and-hai-using-codestral.mdx)
@@ -123,11 +126,17 @@ Integrate with major providers and frameworks
 - [xAI(Grok)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/xai-grok.mdx)
 - [Mistral](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/mistral-ai.mdx)
 - [DeepSeek](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/deepseek.mdx)
+- [Groq](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/groq.mdx)
+- [Cerebras](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/cerebras.mdx)
+- [Doubao](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/doubao.mdx)
+- [Fireworks AI](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/fireworks-ai.mdx)
+- [Z AI(Zhipu AI)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/zai.mdx)
 - [Ollama](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/ollama.mdx)
 - [OpenAI](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/openai.mdx)
 - [OpenAI Compatible](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/openai-compatible.mdx)
 - [OpenRouter](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/openrouter.mdx)
 - [SAP AI Core](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/sap-aicore.mdx)
+- [Vercel AI Gateway](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/vercel-ai-gateway.mdx)
 - [Requesty](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/provider-config/requesty.mdx)
 
 ---
